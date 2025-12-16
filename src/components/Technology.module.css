@@ -1,0 +1,456 @@
+.section {
+  padding: 5rem 2rem;
+  background: var(--section-bg);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--text-color);
+  position: relative;
+}
+
+.sectionTitle::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(135deg, var(--primary-pink), var(--accent-green));
+  margin: 1rem auto 0;
+  border-radius: 2px;
+}
+
+.showcase {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.featured,
+.geekWeek {
+  background: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-color);
+}
+
+.featured h3,
+.geekWeek h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--accent-green);
+}
+
+.projectDesc {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.tech {
+  background: linear-gradient(135deg, var(--primary-pink), var(--accent-green));
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.impact {
+  background: var(--section-bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.impact strong {
+  color: var(--primary-pink);
+}
+
+.tryItBtn {
+  background: linear-gradient(135deg, var(--primary-pink), var(--accent-green));
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.tryItBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 209, 220, 0.4);
+}
+
+.achievements {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.achievement {
+  background: var(--section-bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.metric {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-pink);
+  margin-bottom: 0.5rem;
+}
+
+.achievement p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.skillsSection {
+  margin-bottom: 4rem;
+}
+
+.skillsSection h3 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: var(--text-color);
+  text-align: center;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.skillCard {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.skillCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  border-color: var(--accent-green);
+}
+
+.skillCard h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--accent-green);
+}
+
+.skillCard ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skillCard li {
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  color: var(--text-secondary);
+}
+
+.skillCard li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--primary-pink);
+  font-weight: bold;
+}
+
+.journey {
+  margin-bottom: 4rem;
+}
+
+.journey h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+  text-align: center;
+  font-weight: 700;
+}
+
+.journeySubtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(to bottom, var(--primary-pink), var(--accent-green));
+  border-radius: 2px;
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 3rem;
+  padding-left: 2rem;
+}
+
+.timelineItem::before {
+  content: '';
+  position: absolute;
+  left: -2.5rem;
+  top: 1rem;
+  width: 16px;
+  height: 16px;
+  background: var(--accent-green);
+  border: 4px solid var(--card-bg);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--primary-pink);
+  z-index: 2;
+}
+
+.phaseHeader {
+  margin-bottom: 1.5rem;
+}
+
+.phaseNumber {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary-pink), var(--accent-green));
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.5px;
+}
+
+.phaseTitle {
+  font-size: 1.6rem;
+  color: var(--text-color);
+  font-weight: 700;
+  margin: 0.75rem 0 0 0;
+  letter-spacing: -0.5px;
+}
+
+.phaseContent {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.phaseContent:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transform: translateX(5px);
+}
+
+.focusArea {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem;
+  background: var(--section-bg);
+  border-radius: 12px;
+  border-left: 4px solid var(--accent-green);
+}
+
+.focusLabel {
+  font-weight: 700;
+  color: var(--accent-green);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.focusText {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  font-weight: 600;
+  display: block;
+}
+
+.skillsList {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.skillItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  padding: 0.5rem 0;
+}
+
+.checkmark {
+  color: var(--primary-pink);
+  font-weight: bold;
+  font-size: 1rem;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkmark::before {
+  content: '✓';
+  font-weight: 900;
+}
+
+.milestone {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, rgba(255, 209, 220, 0.15), rgba(152, 193, 169, 0.15));
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-pink);
+  margin-top: 1.5rem;
+}
+
+.milestoneLabel {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--primary-pink);
+}
+
+.milestoneText {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .timeline {
+    padding-left: 1.5rem;
+  }
+
+  .timeline::before {
+    width: 3px;
+  }
+
+  .timelineItem {
+    padding-left: 1.5rem;
+  }
+
+  .timelineItem::before {
+    left: -2.25rem;
+    width: 12px;
+    height: 12px;
+  }
+
+  .phaseTitle {
+    font-size: 1.3rem;
+  }
+
+  .phaseContent {
+    padding: 1.5rem;
+  }
+
+  .milestone {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+}
+
+.growthStory {
+  background: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-color);
+}
+
+.growthStory h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-pink);
+}
+
+.growthStory p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.growthStory p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 3rem 1.5rem;
+  }
+
+  .sectionTitle {
+    font-size: 2rem;
+  }
+
+  .featured,
+  .geekWeek {
+    padding: 1.5rem;
+  }
+
+  .skillsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .timelineItem {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .achievements {
+    grid-template-columns: 1fr;
+  }
+}
